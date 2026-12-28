@@ -8,6 +8,11 @@ group = "dev.violetss"
 
 base { archivesName.set("violet-totem-client") }
 
+tasks.processResources {
+    inputs.property("version", project.version)
+    filesMatching("fabric.mod.json") { expand("version" to project.version) }
+}
+
 dependencies {
     minecraft("com.mojang:minecraft:1.21.11")
     mappings("net.fabricmc:yarn:1.21.11+build.6:v2")
