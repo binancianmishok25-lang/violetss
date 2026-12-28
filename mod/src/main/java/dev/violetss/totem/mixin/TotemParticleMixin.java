@@ -1,6 +1,6 @@
 package dev.violetss.totem.mixin;
 
-import net.minecraft.client.particle.Particle;
+import net.minecraft.client.particle.BillboardParticle;
 import net.minecraft.client.particle.SpriteProvider;
 import net.minecraft.client.world.ClientWorld;
 import net.minecraft.client.particle.TotemParticle;
@@ -21,7 +21,7 @@ public abstract class TotemParticleMixin {
     ) {
         // Deep violet particles with occasional near-black charcoal motes.
         // Keep the dark shade slightly lifted so it remains visible in-game.
-        Particle particle = (Particle) (Object) this;
+        BillboardParticle particle = (BillboardParticle) (Object) this;
         if (Math.random() < 0.28D) {
             particle.setColor(0.075F, 0.035F, 0.105F);
         } else {
