@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "violet_totem",
+  "version": "${version}",
+  "name": "Violet Totem Effects",
+  "description": "Recolors Totem of Undying activation particles in Violet's purple and charcoal palette.",
+  "environment": "client",
+  "mixins": ["violet_totem.client.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
